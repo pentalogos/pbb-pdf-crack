@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 敏感产物：密钥、原始 .pbb、解密结果
+keys/
+*.pbb
+*.pdf
+!docs/**/*.pdf
+
+# 本地产物
+*.log
+*.tmp
+out/
+.DS_Store
+Thumbs.db
